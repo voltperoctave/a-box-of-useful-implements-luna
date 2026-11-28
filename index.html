@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>The Box of Useful Implements</title>
+  <title>A Box of Useful Implements</title>
   <style>
     @font-face { font-family: "Space Grotesk"; font-weight: 400; src: url("assets/fonts/space-grotesk-400.ttf"); }
     @font-face { font-family: "Space Grotesk"; font-weight: 500; src: url("assets/fonts/space-grotesk-500.ttf"); }
@@ -66,7 +66,7 @@
     /* Splash: the artwork on its own paper. Until the add-on knows whether to show it, the window
        is a plain cover, so the interface never flashes up first. */
     #splash { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
-      background: radial-gradient(ellipse at 50% 45%, #fdf3ea 0%, #f7ebdf 60%, #eadccd 100%); cursor: pointer; transition: opacity .5s ease; }
+      background: radial-gradient(ellipse at 50% 45%, #fbf8f7 0%, #f6f2f1 60%, #e9e3e6 100%); cursor: pointer; transition: opacity .5s ease; }
     #splash.out { opacity: 0; pointer-events: none; }
     #splash.pending { background: #0f0d0b; cursor: default; }
     #splash.pending > * { visibility: hidden; animation: none !important; }
@@ -81,11 +81,11 @@
 </head>
 <body>
   <div id="splash" class="pending" title="Click to start">
-    <img src="assets/UsefulImplementsSplash.jpg" alt="The Box of Useful Implements, by EventField Audio">
+    <img src="assets/UsefulImplementsSplash.jpg" alt="A Box of Useful Implements, by EventField Audio">
     <div class="small"><span id="splash-version"></span> · click to start</div>
   </div>
   <header>
-    <span class="title" id="logo" title="Show the splash again">The Box of <em>Useful Implements</em></span>
+    <span class="title" id="logo" title="Show the splash again">A Box of <em>Useful Implements</em></span>
     <span class="by">by</span><img src="assets/EventFieldLogo.png" alt="EventField Audio">
     <span class="spacer"></span><span id="ver"></span>
   </header>

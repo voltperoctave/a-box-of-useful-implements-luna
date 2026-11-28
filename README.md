@@ -1,4 +1,4 @@
-# The Box of Useful Implements for LUNA
+# A Box of Useful Implements for LUNA
 
 By EventField Audio. Odd-metre progressive metal patterns in D minor for drums, bass and guitar:
 shifting time signatures, polymeter and metric modulation, written into LUNA as MIDI with the tempo
@@ -8,7 +8,7 @@ The three parts are **Danielle** (drums), **Justine** (bass) and **Eve** (guitar
 
 ## Use
 
-1. Open **Add Ons > Windows > The Box of Useful Implements**.
+1. Open **Add Ons > Windows > A Box of Useful Implements**.
 2. Pick a section (Verse, Chorus, Build, Breakdown, Outro), a metre (or Surprise me), the number of bars,
    a tempo and, if you like, a metric modulation halfway through. Complexity makes it busier and stranger.
    **New pattern** rolls a new one with the same settings; the seed brings one back.

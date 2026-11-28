@@ -1,4 +1,4 @@
-// The Box of Useful Implements: a small preview player with built-in sounds, so a pattern can be
+// A Box of Useful Implements: a small preview player with built-in sounds, so a pattern can be
 // heard before it goes to LUNA. Classic script: sets globalThis.UsefulImplementsSynth.
 (() => {
   const DRUM = () => globalThis.UsefulImplements.DRUM;

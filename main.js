@@ -1,4 +1,4 @@
-// The Box of Useful Implements: the window.
+// A Box of Useful Implements: the window.
 (() => {
   const U = globalThis.UsefulImplements;
   const L = globalThis.UsefulImplementsLuna;

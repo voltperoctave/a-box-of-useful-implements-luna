@@ -1,4 +1,4 @@
-// The Box of Useful Implements: the LUNA side. Classic script: sets globalThis.UsefulImplementsLuna.
+// A Box of Useful Implements: the LUNA side. Classic script: sets globalThis.UsefulImplementsLuna.
 // Writes a generated pattern into the open session: the tempo and metre changes (so LUNA's grid
 // follows the metric modulation), then one MIDI clip each on new tracks for Danielle, Justine
 // and Eve, from a chosen bar (the playhead's, unless you type another).

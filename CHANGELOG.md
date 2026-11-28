@@ -1,10 +1,10 @@
-# The Box of Useful Implements changelog
+# A Box of Useful Implements changelog
 
 ## 0.1.0 beta
 
 First beta.
 
-- A splash screen with the artwork, once per session (or after 8 hours); click it, or press any key, to start. Click the title to see it again.
+- A splash screen and icon with the artwork, once per session (or after 8 hours); click it, or press any key, to start. Click the title to see it again.
 - **Plugins**: choose an instrument and two inserts for each part's new track (Superior Drummer 3 on Danielle, say). They load when you send, and are remembered. If one won't load, the parts are still written and the status line says which.
 - Octave switches for Justine and Eve (− / +, two down to three up). Justine starts one octave up, Eve at zero. They change what's sent to LUNA, and the preview follows.
 - **At bar**: choose the bar the pattern goes in at. It follows LUNA's playhead until you type a bar; **playhead** goes back to following it.

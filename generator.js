@@ -1,4 +1,4 @@
-// The Box of Useful Implements: the pattern generator. No DOM, no LUNA. Classic script: sets
+// A Box of Useful Implements: the pattern generator. No DOM, no LUNA. Classic script: sets
 // globalThis.UsefulImplements. Everything is original: patterns are assembled at random (from a
 // seed) out of the devices of odd-metre progressive metal, never copied from any recording.
 //
